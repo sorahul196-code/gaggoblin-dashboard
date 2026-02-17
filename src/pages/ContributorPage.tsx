@@ -5,7 +5,6 @@ import {
   Download, 
   FileSpreadsheet, 
   History,
-  Check,
   Clock,
   User,
   BookOpen,
